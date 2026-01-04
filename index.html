@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Surat Untuk Naurah</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400;1,600&family=Dancing+Script:wght@400;700&family=Plus+Jakarta+Sans:wght@300;400;600&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+
+    <style>
+      :root {
+        /* Warm Palette */
+        --bg-paper: #f9f5eb; /* Krem Kertas */
+        --text-primary: #5c4b43; /* Cokelat Tua */
+        --text-secondary: #8d7b68; /* Cokelat Muda */
+        --accent-pink: #d48c94; /* Dusty Pink */
+        --accent-gold: #c69b7b; /* Gold/Sand */
+        --card-bg: #ffffff;
+
+        --font-serif: "Cormorant Garamond", serif;
+        --font-script: "Dancing Script", cursive;
+        --font-sans: "Plus Jakarta Sans", sans-serif;
+      }
+
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      body {
+        background-color: var(--bg-paper);
+        color: var(--text-primary);
+        font-family: var(--font-sans);
+        line-height: 1.8;
+        overflow-x: hidden;
+        /* Texture overlay effect */
+        background-image: url("data:image/svg+xml,%3Csvg width='100' height='100' viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M11 18c3.866 0 7-3.134 7-7s-3.134-7-7-7-7 3.134-7 7 3.134 7 7 7zm48 25c3.866 0 7-3.134 7-7s-3.134-7-7-7-7 3.134-7 7 3.134 7 7 7zm-43-7c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zm63 31c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zM34 90c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zm56-76c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zM12 86c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm28-65c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm23-11c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm-6 60c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm29 22c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zM32 63c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm57-13c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm-9-21c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM60 91c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM35 41c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM12 60c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2z' fill='%23d4a373' fill-opacity='0.1' fill-rule='evenodd'/%3E%3C/svg%3E");
+      }
+
+      .container {
+        max-width: 800px;
+        margin: 0 auto;
+        padding: 4rem 2rem;
+      }
+
+      /* Header Section */
+      header {
+        text-align: center;
+        margin-bottom: 5rem;
+        position: relative;
+      }
+
+      .header-subtitle {
+        font-family: var(--font-sans);
+        font-size: 0.9rem;
+        letter-spacing: 3px;
+        text-transform: uppercase;
+        color: var(--accent-gold);
+        margin-bottom: 1rem;
+        display: block;
+      }
+
+      h1 {
+        font-family: var(--font-serif);
+        font-size: 3rem;
+        line-height: 1.2;
+        margin-bottom: 2rem;
+        color: var(--text-primary);
+      }
+
+      .intro-text {
+        font-size: 1.1rem;
+        color: var(--text-secondary);
+        max-width: 600px;
+        margin: 0 auto;
+        font-style: italic;
+      }
+
+      /* Content Cards */
+      .reason-card {
+        background: var(--card-bg);
+        padding: 3rem;
+        margin-bottom: 3rem;
+        border-radius: 20px;
+        box-shadow: 0 10px 40px rgba(92, 75, 67, 0.05);
+        border: 1px solid rgba(212, 140, 148, 0.2);
+        position: relative;
+        opacity: 0; /* Hidden for animation */
+        transform: translateY(30px);
+        transition: all 0.8s cubic-bezier(0.2, 0.8, 0.2, 1);
+      }
+
+      .reason-card.visible {
+        opacity: 1;
+        transform: translateY(0);
+      }
+
+      .card-number {
+        font-family: var(--font-serif);
+        font-size: 4rem;
+        color: rgba(212, 140, 148, 0.15);
+        position: absolute;
+        top: 20px;
+        right: 30px;
+        font-weight: 700;
+      }
+
+      .card-title {
+        font-family: var(--font-serif);
+        font-size: 1.8rem;
+        color: var(--accent-pink);
+        margin-bottom: 1.5rem;
+        display: flex;
+        align-items: center;
+        gap: 15px;
+      }
+
+      .card-content {
+        font-size: 1.05rem;
+        color: var(--text-primary);
+        white-space: pre-line; /* Menjaga spasi dan enter dari pesan asli */
+      }
+
+      /* Styling for emphasized text found in user message */
+      strong {
+        color: #8a4a52;
+        font-weight: 700;
+      }
+
+      /* Final Section */
+      .final-section {
+        text-align: center;
+        margin-top: 6rem;
+        padding: 4rem 2rem;
+        background: white;
+        border-radius: 30px;
+        position: relative;
+        overflow: hidden;
+        box-shadow: 0 20px 60px rgba(92, 75, 67, 0.1);
+      }
+
+      .final-section::before {
+        content: "";
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        height: 5px;
+        background: linear-gradient(90deg, var(--accent-pink), var(--accent-gold));
+      }
+
+      .final-message {
+        font-family: var(--font-serif);
+        font-size: 1.4rem;
+        font-style: italic;
+        margin-bottom: 2rem;
+        color: var(--text-primary);
+      }
+
+      .signature {
+        font-family: var(--font-script);
+        font-size: 2rem;
+        color: var(--accent-pink);
+        margin-top: 3rem;
+        line-height: 1.5;
+      }
+
+      /* Music Button */
+      .music-btn {
+        position: fixed;
+        bottom: 30px;
+        right: 30px;
+        width: 50px;
+        height: 50px;
+        background: var(--text-primary);
+        color: var(--bg-paper);
+        border-radius: 50%;
+        border: none;
+        cursor: pointer;
+        box-shadow: 0 5px 20px rgba(0, 0, 0, 0.2);
+        z-index: 100;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        transition: transform 0.3s;
+      }
+
+      .music-btn:hover {
+        transform: scale(1.1);
+      }
+
+      .flower-icon {
+        color: var(--accent-pink);
+        margin-bottom: 20px;
+        animation: pulse 2s infinite;
+      }
+
+      @keyframes pulse {
+        0% {
+          transform: scale(1);
+        }
+        50% {
+          transform: scale(1.1);
+        }
+        100% {
+          transform: scale(1);
+        }
+      }
+
+      /* Mobile Adjustments */
+      @media (max-width: 768px) {
+        h1 {
+          font-size: 2.2rem;
+        }
+        .container {
+          padding: 3rem 1.5rem;
+        }
+        .reason-card {
+          padding: 2rem;
+        }
+        .card-number {
+          font-size: 3rem;
+          top: 15px;
+          right: 20px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <audio id="bgMusic" loop>
+      <source src="asset/music/Richard Marx - Right Here Waiting (Official Music Video) [S_E2EHVxNAE].mp3" type="audio/mpeg" />
+    </audio>
+    <button class="music-btn" onclick="toggleMusic()">
+      <i class="fas fa-music"></i>
+    </button>
+
+    <div class="container">
+      <header>
+        <span class="header-subtitle">UNTUK NAURAHKU</span>
+        <h1>Jawaban Hati<br />Atas Keresahanmu</h1>
+        <p class="intro-text">"Setelah aku menyimpulkan apa yang kamu utarakan tadi aku juga ingin menjawab, aku juga ingin mengklarifikasi atas pernyataan yang kamu berikan to me sayangku..."</p>
+      </header>
+
+      <div class="reason-card">
+        <div class="card-number">01</div>
+        <h3 class="card-title"><i class="fas fa-heart"></i> Tentang Kepantasan</h3>
+        <div class="card-content">
+          apa yang kamu bilang terhadap aku, pada kamu saat menyatakan kamu ngga pantes buat aku, aku menolak pernyataan itu bub, karena just u that deserve me, u deserve me sayangku, cuma kamu yang pantas buat dapetin aku, cuma kamu yang
+          pantas buat milikin akuuu, dan cumaa kamuu yang cocok buat dampingin aku, cuma kamuuu yang cocok buat akuuu sayangkuuu, dan untuk ketika kamu bilang kamu ngerasa ngga pantes buat dapetin apa yang aku kasih, kamu pantas. sekali
+          lagiii aku bilang
+          <strong
+            >hanya kamu yang PANTAS mendapatkan perilaku aku yang baik, semua uang yang aku sisihkan, semua waktu yang aku berikan, semua tenaga yang aku tunjukkan. YAAANG PANTASS UNTUUKK MENDAPATKAN ITU SEMUAAA DARIII AKUU, CUMAAA KAMUU.
+            SEKALI LAGI AKU BILAAANG HANYAAA KAMUUU YANG PANTAS UNTUK DAPETIN ITU SEMUA.</strong
+          >
+          dan akuuu mauu menjawaab pertanyaan kamu, Sayaangku, aku merasa apa yang kamu berikan terhadap aku itu sudah sangat cukup buat aku, kamu sudah membuktikan itu melalui ucapan, tindakan, serta pikiran yang kamu terapkan terhadap
+          kamu sendiri sayangku.
+        </div>
+      </div>
+
+      <div class="reason-card">
+        <div class="card-number">02</div>
+        <h3 class="card-title"><i class="fas fa-comments"></i> Tentang Gengsi</h3>
+        <div class="card-content">
+          Sayaangku, aku mengerti, aku memahami, ketika kamu mengatakan kamu kurang transparan karena gengsi. aku tau di lubuk hati kamu yang terdalam kamu tidak mau melakukan gengsi seperti itu, tapi karena ini adalah pengalaman pertama
+          kamu, pengalaman pertama aku, pengalaman pertama kita bersama itu suatu hal yang wajar, bahkan aku sendiripun <strong>sangat sering gengsi ketika aku berbicara sama kamu.</strong> dan itu
+          <strong>suatu hal yang wajar, dan aku bangga ketika kamu mengatakan janji di depan diriku, "iyaaa bubb, aku berjanji akan berusaha semaksimal mungkin untuk mengurangi rasa gengsi ini".</strong> kamu tau ngga apa yang ada di
+          pikiran aku saat itu?
+          <strong
+            >hati aku luluh bub, aku SANGAT MENGAPRESIASI dan aku SANGAT BANGGA terhadap kamu yang MAU MEMBENAHI DIRI BERSAMA DIRIKU YANG JUGA MEMBENAHI AKU SENDIRI. WAKTU ITU AKU SANGAAAAAATTT TERHARUUUUUUUU KAMU BILANG KAYA GITU.</strong
+          >
+          aku merasa menjadi <strong>Laki-Laki yang SANGAAAAAAAAAAAT DIHARGAIIIIII oleh PASANGANNYA SENDIRIIIII.</strong> asal kamu tauu yaaa sayaaangku, aku yakin <strong>SANGAT JARAAAAAANG SEKALIIII</strong> wanita yang mau mengakui apa
+          kesalahannya sendiri dan mauu memperbaiki hal tersebut <strong>BERSAMA AKU.</strong> kamu adalah 1 dari sekian ribu, bahkan juta, bahkan milyat, bahkan triliun sekalipun yang tidak terpengaruh
+          <strong>OLEH STANDARD TIKTOK</strong> dann akuuu sangaaaaaaat banggaaa terhadap kamuuuu sayaangkuuu 🥺.
+        </div>
+      </div>
+
+      <div class="reason-card">
+        <div class="card-number">03</div>
+        <h3 class="card-title"><i class="fas fa-infinity"></i> Kenapa Masih Mau?</h3>
+        <div class="card-content">
+          kenapaa akuuu masiii mauuu samaa kamu? karena <strong>CUMA KAMU, HANYA KAMU YANG MAU NGERTIIN PERASAAN AKU, YANG MENGHARGAII AKUUU, YANG AMAT SANGAT SAYANG TERHADAPKU, AKU MERAASAAAAAA SANGAAAAT SAYAAANG SAMA KAMUUUU.</strong> dan
+          apa yang kamu katakan sifat jelek kamu yang membuat hubungan kita menjadi minus, lantas aku pun jugaa yang membuat hubungan kita menjadii minuss, duhaii sayaangkuu, manusia tak akan pernah luput darii segala sifat jelek, dan itu
+          menjadi salah satu fitrahnya manusia, maka darii ituu akuu mauuu sekaaaliiii dengaaaan sukaaa relaaaaa
+          <strong>kita saling memperbaiki, saling mengingatkan ketika kita berbuat hal buruk, dan itu adalah fungsi sebenarnya dari kata "BERPASANGAN".</strong> dan ketika kamu menyatakan aku cuma mikirin kamu doang, justruuu ituuu
+          sayaaang, ketika aku sudah matang ingin berpasangan, berdampingan bersama dirimu, makaaa akuuu akannn sangaaat sukaa relaa <strong>dengaaann senaaang hatiii memikirkannn kamuuuu.</strong>
+        </div>
+      </div>
+
+      <div class="reason-card">
+        <div class="card-number">04</div>
+        <h3 class="card-title"><i class="fas fa-shield-heart"></i> Tidak Akan Capek</h3>
+        <div class="card-content">aku tidak akan pernah capek untuk menghadapi kamu, dan aku <strong>SAMAAA SEKAAALIIII TIDAAAK MUAK MENGHADAPI PASANGAN, MENGHADAPI KEKASIH HATIKU.</strong></div>
+      </div>
+
+      <div class="reason-card">
+        <div class="card-number">05</div>
+        <h3 class="card-title"><i class="fas fa-clock"></i> Tentang Waktu Sendiri</h3>
+        <div class="card-content">
+          aku tidak akan pernah capek untuk menghadapi kamu, entah itu aku harus ngasih kita waktu sejenak buat sendiri, aku tidak akan keberatan jika itu sangat dibutuhkan karena aku memahami kamu, aku mengapresiasi kamu, aku ngertiin
+          kamu. Sayaaangkuuu akan kuhadapin itu semua bersama kamu. dan <strong>aku siap.</strong>
+        </div>
+      </div>
+
+      <div class="reason-card">
+        <div class="card-number">06</div>
+        <h3 class="card-title"><i class="fas fa-sun"></i> Kamu Bukan Beban</h3>
+        <div class="card-content">
+          kamu bukanlah benalu dalam hubungan kita,
+          <strong
+            >kaamuuu adalah sumber semangatkuuu, kamu adalah tujuankuuu, kamu adalah alasan aku bisa kuat menghadapi semua ini sayangku. dan aku tegaskan lagii dann lagiiii dan tidak akan pernah aku bosan bosannya mengatakan hal iniii
+            untukmuu sayaaangkuu, Aku Sama Sekali Tidak Merasa Kerepotann "SAMAAA SEKAALIII, SEDIKIT PUNNN TIDAKKK".</strong
+          >
+        </div>
+      </div>
+
+      <div class="reason-card">
+        <div class="card-number">07</div>
+        <h3 class="card-title"><i class="fas fa-hand-holding-heart"></i> Nasehat & Kebebasan</h3>
+        <div class="card-content">
+          Sayaaangku, segala hal yang pernah kamu nasehatin buat aku, itu sangat berarti buat aku, kamu tau ngga? waktu kamu ngelarang aku balapan dan mengingatkan aku atas ke-friendlyanku kamu tau ngga apa yang sebenernyaa akuu rasainn?
+          aku seneng banget loh bub, ternayata seseorang yang aku cintain sangaaaat dan begituuuu peduliinyaaa terhadap keselamatanku, selama inii akuu tidak pernah mendapatkan semua itu, yang kamu berikan kepadaku adalah alasan kenapa aku
+          bisa sejauh ini melakukan apa yang aku lakukan untukmu, sayangku. terkait friendly jugaaa aku paham ketika seseorang sudah berkomitmen dengan pasangan maka memasang barrier untuk tidak friendly dengan lawan jenis adalah hal yang
+          wajib, dann akuuu seneeeeng bangettt yang menegur akuuu adalahh kamuu, sayangkuu, seorang yang aku cintai sepenuh hati. dan sampai saat inii aku berterima kasihhhh sekaalliii atas peringatannn yang kamuu berikan kepadakuuu
+          cintakuu. pada bagian aku bisa main kemana aja, tau nggak sih bub, sebelumm akuu kedatangan kamunyaaa akuu berjalan kemana mana dengan hati yang hampa, setelah aku bertemu dengan kekasihku, yaitu kamu aku sekarang ngga merasaaa
+          kesepiaann, dann aku seneeeeng bangeeeettt ketikaaa kamu ngingetin aku buat selaluuu ngabarin kamuuu, akunya merasa, aku dipeduliin aku diperhatiin oleh seseorang yang akuu sangaaaaat sayaaangiii. untuk masalah finansiall aku punn
+          sudaaa pernahh memberikan kamuuu pemahaman bahwaaaa uang yang aku keluarkan pun ituuu trade menjadiii bahagianyaaa akuuuu, aku bangga bisaaa beliin kamuu sesuatuu, walaupun harganyaaa memang tak semahal ituu,, tapii aku bangga
+          sayaaangkuuu dann kenyataannyaaa sampaaiii saat iniii aku masii bisaa menabung malahh sekarang bareng sama orang yang paling akuuu sayaaaaangiii, yang paling aku cintaiii 🥺🫶🏻.
+        </div>
+      </div>
+
+      <div class="reason-card">
+        <div class="card-number">08</div>
+        <h3 class="card-title"><i class="fas fa-star"></i> Yang Terbaik</h3>
+        <div class="card-content">aku sudahhh sangaaat mendapatkan yang terbaik dari yang terbaik, yaitu <strong>Kamu.</strong> sekaliii lagiii aku ulangin yaaa sayaaangkuu, yaitu <strong>Kamu.</strong></div>
+      </div>
+
+      <div class="reason-card">
+        <div class="card-number">09</div>
+        <h3 class="card-title"><i class="fas fa-eye-slash"></i> Tak Peduli Dunia Luar</h3>
+        <div class="card-content">
+          akuu sudahh tidak memperdulikann lagii tentang diluar semenjak aku menjalin hubungan bersama kekasihku, yaitu kamuu di tanggal 23 October 2025, di tempat yang indah itu, dan aku yakin kamu adalah yang terbaik bagi aku, cumaa kamuu
+          yang berhak mendapatkan kasih sayang akuu, dan kamuu sudahhh banyaaaak sekaaaliii memberikan kasih sayaaang yang begituuu lembuuuutt dannn saaangaaaat besaaar terhadap seseorang yang tabu dalam hal percintaan yang menjadi
+          kekasihmu, yaitu <strong>Aku.</strong>
+        </div>
+      </div>
+
+      <div class="reason-card">
+        <div class="card-number">10</div>
+        <h3 class="card-title"><i class="fas fa-water"></i> Kesalahpahaman</h3>
+        <div class="card-content">
+          Sayaaangkuuu, yang jauh lebih memahamin perasaaann akuuu, itu adalah <strong>Kamu.</strong> dann pria dengan wanita yang memiliki hubungan pastii akan melewati fase kesalah pahaman dan itu adalah ombak yang tidak dapat dihindari.
+          dan aku bersyukur ketika aku menimbulkan kesalah pahaman, kamu, kekasihku, memaafkankuu dengannn maaf yang lembut, maaf yang elok didengar oleh telingaku dan kalauu bubbii tauu, silent treatment itu ketika terjadi di awal
+          pertengkaran sajaa, itu bukan suatu hal yang negatif, melainkan kitaa memerlukan waktuu untuk menjernihkan pikiran kitaa masing masiiingg dan itu hal yang lazim saaayaaangkuu dan masalah foto ituu aku tidakk akannn
+          mempermasalahkannyaa ketika kamu bilang tidaaak aku akann menghargainyaa dengann penuuuuhh kasiihhh sayaaang 🤗.
+        </div>
+      </div>
+
+      <div class="reason-card">
+        <div class="card-number">11</div>
+        <h3 class="card-title"><i class="fas fa-hourglass-start"></i> Proses Mencerna</h3>
+        <div class="card-content">
+          apaaa yang kamuu bilaaang tentang banyak yang seharusnya aku dapetin dari kamu, bukan kamuuu tidaaa bisaaa melainkann kamu perlu waktuu untuk mencernaaa segalaaaa hal inii, apalagii inii adalah pengalaman pertamaa kamuu,
+          pengalaman pertamaa akuu, juga pengalaman pertamaa kitaaa sebagai pasangan yang saling menyayangi satuu samaa lainn. dan akuu, pasanganmu, kekasihmu, Dhiya' Akhfiya' akaaaannn selaaaluuu menemaaniii kamuuu dan menantikaaan
+          apapunnn yang akan kamu kasih kepadaaa dirikuuu. karena <strong>Aku begitu Mencintai dan Menyayangi dirimu, oh sayaangkuuu.</strong>
+        </div>
+      </div>
+
+      <div class="reason-card">
+        <div class="card-number">12</div>
+        <h3 class="card-title"><i class="fas fa-check-double"></i> Kesimpulan</h3>
+        <div class="card-content">akuuu sudaaaah mendapattkann yang terbaaaiiikkk dariiii yangg terbaaiiikk semenjaaaak akuuu mengenal dan menjalin hubungan bersamaaaa dirimuuu, duhaaii sayaaangku.</div>
+      </div>
+
+      <div class="final-section">
+        <i class="fas fa-spa flower-icon" style="font-size: 2rem"></i>
+        <div class="final-message">
+          <p>
+            "Bub, aku nggak ingin kamu merasa 'minus', karena bagiku kita adalah satu tim yang sedang memulai perjalanan. Kita nggak perlu mencari siapa yang lebih atau kurang, tapi mari kita berjanji untuk memperbaiki sikap kita sebelumnya
+            secara bersama-sama. Aku nggak butuh kamu yang sempurna, aku hanya butuh kamu yang mau terus berpegangan tangan denganku untuk tumbuh menjadi versi terbaik kita setiap harinya."
+          </p>
+        </div>
+
+        <div class="signature">
+          Tertanda, seorang yang akan selalu menemani<br />
+          disetiap apapun keadaannya dirimu,<br />
+          kekasihmu:<br /><br />
+          Dhiya' ~
+        </div>
+      </div>
+    </div>
+
+    <script>
+      // Scroll Animation Logic
+      document.addEventListener("DOMContentLoaded", () => {
+        const observerOptions = {
+          threshold: 0.1,
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              entry.target.classList.add("visible");
+            }
+          });
+        }, observerOptions);
+
+        const cards = document.querySelectorAll(".reason-card");
+        cards.forEach((card, index) => {
+          // Add staggered delay for nice effect
+          card.style.transitionDelay = `${index * 0.05}s`;
+          observer.observe(card);
+        });
+      });
+
+      // Music Toggle Logic
+      const bgMusic = document.getElementById("bgMusic");
+      let isPlaying = false;
+
+      function toggleMusic() {
+        if (isPlaying) {
+          bgMusic.pause();
+          document.querySelector(".music-btn").innerHTML = '<i class="fas fa-music"></i>';
+        } else {
+          bgMusic.play();
+          document.querySelector(".music-btn").innerHTML = '<i class="fas fa-pause"></i>';
+        }
+        isPlaying = !isPlaying;
+      }
+
+      // Auto play attempt
+      window.addEventListener(
+        "click",
+        () => {
+          if (!isPlaying) toggleMusic();
+        },
+        { once: true }
+      );
+    </script>
+  </body>
+</html>
